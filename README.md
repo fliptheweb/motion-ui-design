@@ -82,6 +82,7 @@ Software for producing UI animations, grouped by technology and output format (v
 * [Adobe Flash](http://www.adobe.com/products/flash.html) – Software for creating vector graphics, animations, games, etc.
 * [Apple Keynote](https://www.apple.com/ru/mac/keynote/) – MacOS app for presentations, but also great for high-fidelity animations and prototypes:
 	* [How To Prototype UI Animations In Keynote](http://www.smashingmagazine.com/2015/08/animating-in-keynote/).
+* [Destiny](https://nandai.org/studio) – Native Apple Silicon studio combining visual storyboards, 48 kHz scoring, and ProRes timeline motion workflows.
 
 ### Visual programming
 * Quartz Composer – MacOS app with a node-based visual programming language for prototyping MacOS/iOS apps (discontinued by Apple):
