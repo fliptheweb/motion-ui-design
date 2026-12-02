@@ -125,6 +125,7 @@ And, of course, your secret weapon — pen and paper!
 * [Awesome CSS3 animations](http://pavlyukpetr.com/awesome/) – Library of animations.
 * [All Animation](http://all-animation.github.io/) – Set of fun animations to make your project sexier.
 * [Mantra](http://jeremyckahn.github.io/mantra/) – Tool for creating keyframes animation.
+* [Tahrikit](https://github.com/shadyali-eg/tahrikit) – 2000+ copy-paste motion graphics as standalone HTML/CSS/JS files, free for commercial use.
 
 ### JavaScript
 * [GreenSock](http://greensock.com/) – Ultra high-performance, professional-grade animation for the modern web.
