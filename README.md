@@ -36,6 +36,7 @@ Feel free to [add something interesting](contributing.md) (todo inside) by pull 
 * [ui-animations.tumblr.com](http://ui-animations.tumblr.com/) – Animations in software user interfaces.
 * [hoverstat.es](http://hoverstat.es/) – A collection of interesting web sites curated by Animade studio.
 * [appealing.](http://app-ealing.com/) – A collection of mobile transitions and animations.
+* [Refto Explore](https://refto.one/explore) – Free, no-signup curated gallery of website and product UI screenshots for visual inspiration.
 
 ### Pinterest boards
 * [Gestures, transitions, animations](http://pinterest.com/jvetrau/gestures-transitions-animations/) by Yuri Vetrov.
